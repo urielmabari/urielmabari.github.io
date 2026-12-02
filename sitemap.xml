@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://urielmabari.github.io/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://urielmabari.github.io/photo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/projet-electronique-vue-ensemble.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/projet-electronique-produits.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/projet-electronique-clients.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/projet-electronique-boutiques-troc.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/projet-electronique-synthese.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/smile/apercu/SMILE_apercu_1_vue_universite.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/smile/apercu/SMILE_apercu_2_ue_a_risque.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/pharmacie/apercu/Pharmacie_1_performance.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/pharmacie/apercu/Pharmacie_2_produits_saisonnalite.png</image:loc></image:image>
+    <image:image><image:loc>https://urielmabari.github.io/pharmacie/apercu/Pharmacie_3_stock_peremption.png</image:loc></image:image>
   </url>
 </urlset>
